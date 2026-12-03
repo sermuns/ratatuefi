@@ -90,3 +90,17 @@ eject /path/to/disk
 > disable secure boot on machine before trying to boot
 
 Now try booting the USB drive!
+
+## AI usage
+
+I chatted with an LLM to understand UEFI and assess feasibility before starting coding.
+
+No artificial intelligence has seen or read the code in the codebase.
+
+<a href="https://0rwx.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://0rwx.com/static/AI-R-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://0rwx.com/static/AI-R-light.svg">
+  <img alt="brainmade" src="https://0rwx.com/static/AI-R-light.svg">
+</picture>
+</a>
