@@ -95,10 +95,10 @@ Now try booting the USB drive!
 
 I chatted with an LLM to understand UEFI and assess feasibility before starting coding.
 
-No artificial intelligence has seen or read the code in the codebase.
+No artificial intelligence has seen or written the code in the codebase.
 
 <a href="https://0rwx.com/">
-<picture>
+<picture width="100">
   <source media="(prefers-color-scheme: dark)" srcset="https://0rwx.com/static/AI-R-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://0rwx.com/static/AI-R-light.svg">
   <img alt="brainmade" src="https://0rwx.com/static/AI-R-light.svg">
