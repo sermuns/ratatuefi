@@ -21,7 +21,7 @@ log = "0.4"
 ratatuefi = { path = "." }
 ratatui = { version = "0.30", default-features = false }
 # TODO: maybe remove `qemu` for physical machines?
-uefi = { version = "0.41", features = ["alloc", "global_allocator", "logger", "panic_handler", "qemu"] }
+uefi = { version = "0.42", features = ["alloc", "global_allocator", "logger", "panic_handler", "qemu"] }
 
 [dependencies]
 log.workspace = true
